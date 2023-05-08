@@ -36,7 +36,7 @@ cd /PaddleOCR
 pip install -r requirements.txt
 pip install protobuf==3.20.0
 ```
-### 1.4 数据标注软件安装
+### 1.3 数据标注软件安装
 ```
 windows安装标注软件工具
 
@@ -83,7 +83,7 @@ get_one_image(train)
 ```
 
 
-### 1.3 模型训练
+### 1.5 模型训练
 ####  下载预训练模型
 下载我们需要的PP-OCRv3识别预训练模型
 
@@ -170,7 +170,7 @@ python tools/eval.py -c configs/rec/PP-OCRv3/ch_PP-OCRv3_rec_distillation.yml -o
 | 1 | PP-OCRv3中英文超轻量识别预训练模型finetune |82.20%|
 
 
-###  1.4 模型导出推理
+###  1.6 模型导出推理
 训练完成后，可以将训练模型转换成inference模型。inference 模型会额外保存模型的结构信息，在预测部署、加速推理上性能优越，灵活方便，适合于实际系统集成。
 ####  模型导出
 导出命令如下：
