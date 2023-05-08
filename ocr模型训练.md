@@ -164,11 +164,11 @@ python tools/train.py -c configs/rec/PP-OCRv3/ch_PP-OCRv3_rec_distillation.yml
 # 评估finetune效果
 python tools/eval.py -c configs/rec/PP-OCRv3/ch_PP-OCRv3_rec_distillation.yml -o Global.checkpoints="./output/ch_PP-OCR_v3_rec/best_accuracy"
 ```
-
+```
 结果如下：
 | 0 | PP-OCRv3中英文超轻量识别预训练模型直接预测 |70.40%|
 | 1 | PP-OCRv3中英文超轻量识别预训练模型finetune |82.20%|
-
+```
 
 ###  1.6 模型导出推理
 训练完成后，可以将训练模型转换成inference模型。inference 模型会额外保存模型的结构信息，在预测部署、加速推理上性能优越，灵活方便，适合于实际系统集成。
