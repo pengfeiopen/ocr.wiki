@@ -1,22 +1,20 @@
 
 ## 1 文字识别
+```
 文本识别的任务是识别出图像中的文字内容，一般输入来自于文本检测得到的文本框截取出的图像文字区域。文本识别一般可以根据待识别文本形状分为规则文本识别和不规则文本识别两大类。规则文本主要指印刷字体、扫描文本等，文本大致处在水平线位置；不规则文本往往不在水平位置，存在弯曲、遮挡、模糊等问题。不规则文本场景具有很大的挑战性，也是目前文本识别领域的主要研究方向。本项目基于PP-OCRv3算法进行优化。
-
-### 1.1 PP-OCRv3识别算法介绍
+```
+## 1.1 PP-OCRv3识别算法介绍
+```
 PP-OCRv3的识别模块是基于文本识别算法[SVTR](https://arxiv.org/abs/2205.00159)优化。SVTR不再采用RNN结构，通过引入Transformers结构更加有效地挖掘文本行图像的上下文信息，从而提升文本识别能力。
-
-
-
-
-### 1.2 环境准备
-# 切换到工作目录下
-
+```
+## 1.2 环境准备
+```
 # 机器配置需求
 操作系统 ：ubuntu22.04
 内存：64GB
 显存：12GB
 软件版本 docker、nvidia-docker、nvidia驱动
- 
+# 切换到工作目录下
 cd /home/Projects
 # 首次运行需创建一个docker容器，再次运行时不需要运行当前命令
 # 创建一个名字为ppocr的docker容器，并将当前目录映射到容器的/paddle目录下
@@ -37,10 +35,9 @@ git clone https://github.com/pengfeiopen/PaddleOCR.git
 cd /PaddleOCR
 pip install -r requirements.txt
 pip install protobuf==3.20.0
-
-
+```
 ### 1.3 数据标注软件安装
-
+```
 windows安装标注软件工具
 
 labelImg
@@ -50,12 +47,12 @@ labelImg
 AnyLabeling:
 工具地址：:https://github.com/vietanhdev/anylabeling
 视频教程https://www.bilibili.com/video/BV1TZ4y1S76W/
-
+```
 ### 1.4 数据准备
 [计量设备屏幕字符识别数据集]数据来源于实际项目中各种计量设备的数显屏，以及在网上搜集的一些其他数显屏，包含训练集19912张，测试集4099张。
-
+```
 ic15_data.zip
-
+```
 ```python
 # 解压下载的数据集到指定路径下
 
