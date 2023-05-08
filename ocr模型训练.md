@@ -52,6 +52,8 @@ AnyLabeling:
 [计量设备屏幕字符识别数据集]数据来源于实际项目中各种计量设备的数显屏，以及在网上搜集的一些其他数显屏，包含训练集19912张，测试集4099张。
 ```
 ic15_data.zip
+链接：https://pan.baidu.com/s/1aauuDyZ4I0_dsBem-ZS7Zg 
+提取码：uu65
 ```
 ```python
 # 解压下载的数据集到指定路径下
