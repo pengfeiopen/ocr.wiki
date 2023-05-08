@@ -181,7 +181,7 @@ python tools/export_model.py -c configs/rec/PP-OCRv3/ch_PP-OCRv3_rec_distillatio
 ```
 转换成功后，在目录下有三个文件：
 ```
-inference/en_PP-OCRv3_rec/
+inference/rec_ppocrv3/
     ├── inference.pdiparams         # 识别inference模型的参数文件
     ├── inference.pdiparams.info    # 识别inference模型的参数信息，可忽略
     └── inference.pdmodel           # 识别inference模型的program文件
